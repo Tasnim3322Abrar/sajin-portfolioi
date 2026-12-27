@@ -65,9 +65,9 @@
     <p>I’m a Computer Science &amp; Engineering student at the University of Asia Pacific, passionate about software development, machine learning and intelligent systems. I enjoy building scalable platforms.</p>
     <dl>
       <div><dt>Degree</dt><dd>BSc in CSE</dd></div>
-      <div><dt>CGPA</dt><dd>3.69 / 4.0 </dd></div>
+      <div><dt>CGPA</dt><dd>3.69 / 4.0</dd></div>
       <div><dt>Interests</dt><dd>Software, ML, computer vision</dd></div>
-      <div><dt>Workshops</dt><dd>Robotics, Cyber Security</dd></div>
+      <div><dt>Workshops</dt><dd>Robotics, cyber security</dd></div>
     </dl>
   </div>
 </section>
@@ -87,8 +87,7 @@
   </ul>
 </section>
 
-
-  <section id="projects" class="reveal">
+<section id="projects" class="reveal">
   <h2>Work</h2>
   <div class="grid">
     <article class="tilt featured">
@@ -110,16 +109,18 @@
         <a class="btn" href="https://github.com/Tasnim3322Abrar/HASTIKA-ICON-2026" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </article>
-    <article class="tilt featured">
+    <article class="tilt">
       <div class="shots"><img src="images/asloj_img.png" alt="ASLoj screen"><img src="images/asloj2_img.png" alt="ASLoj second screen"></div>
       <h3>ASLoj online judge</h3><p>University-level competitive programming platform.</p>
       <ul class="tags"><li>Python</li><li>django</li></ul>
       <a class="btn" href="https://github.com/lubabahasan/ASLoj">View on GitHub</a>
     </article>
     <article class="tilt">
+
       <div class="shots"><img src="images/uap_cse1.png" alt="UAP CSE website"><img src="images/uap_cse2.png" alt="UAP CSE second page"></div>
+      <span class="badge">Full Working</span>
       <h3>UAP CSE website</h3><p>Academic website for the CSE department.</p>
-      <ul class="tags"><li>Python</li><li>django</li><li>JS</li><li>API</li></ul>
+      <ul class="tags"><li>Python</li><li>django</li><li>API</li><li>JS</li><li>HTML</li><li>CSS</li></ul>
       <a class="btn" href="https://cse.uap-bd.edu/">Visit website</a>
     </article>
     <article class="tilt">
@@ -144,43 +145,26 @@
   </div>
 </section>
 
-
-<!--<section id="projects" class="reveal">-->
-<!--  <h2>Work</h2>-->
-<!--  <div class="grid">-->
-<!--    <article class="tilt">-->
-<!--      <div class="shots"><img src="images/asloj_img.png" alt="ASLoj screen"><img src="images/asloj2_img.png" alt="ASLoj second screen"></div>-->
-<!--      <h3>ASLoj online judge</h3><p>University-level competitive programming platform.</p>-->
-<!--      <a class="btn" href="https://github.com/lubabahasan/ASLoj">View on GitHub</a>-->
-<!--    </article>-->
-<!--    <article class="tilt">-->
-<!--      <div class="shots"><img src="images/uap_cse1.png" alt="UAP CSE website"><img src="images/uap_cse2.png" alt="UAP CSE second page"></div>-->
-<!--      <h3>UAP CSE website</h3><p>Academic website for the CSE department.</p>-->
-<!--      <a class="btn" href="https://cse.uap-bd.edu/">Visit website</a>-->
-<!--    </article>-->
-<!--  </div>-->
-<!--</section>-->
-
 <section id="education" class="reveal">
   <h2>Education</h2>
   <ol class="timeline">
     <li>
       <span class="years">Year – Year</span>
       <h3>Secondary School Certificate (SSC)</h3>
-      <p>P.D.B High School, Bheramara, Kushtia</p>
-      <p>GPA: 5.0/5.0</p>
+      <p>Your school name</p>
+      <p>GPA: add yours</p>
     </li>
     <li>
       <span class="years">Year – Year</span>
       <h3>Higher Secondary Certificate (HSC)</h3>
-      <p>Birshreshtha Munshi Abdur Rouf Public College, Dhaka</p>
-      <p>GPA: 5.0/5.0</p>
+      <p>Your college name</p>
+      <p>GPA: add yours</p>
     </li>
     <li>
       <span class="years">Year – Present</span>
-      <h3>BSc in Computer Science &amp; Engineering, Dhaka</h3>
+      <h3>BSc in Computer Science &amp; Engineering</h3>
       <p>University of Asia Pacific</p>
-      <p>CGPA: 3.69 / 4.0 </p>
+      <p>CGPA: 3.69 / 4.0</p>
     </li>
   </ol>
 </section>
@@ -196,9 +180,20 @@
 
 <section id="contact" class="reveal">
   <h2>Say hello</h2>
-  <a class="btn" href="mailto:tasnimabrar2000@gamil.com">Email me</a>
+<!--  <a class="btn" href="mailto:tasnimabrar2000@gmail.com?subject=Hello%20Sajin">Email me</a>-->
+  <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=tasnimabrar2000@gmail.com&amp;su=Hello%20Sajin" target="_blank" rel="noopener">Write in Gmail</a>
   <a class="btn" href="https://github.com/Tasnim3322Abrar" target="_blank" rel="noopener">GitHub</a>
   <a class="btn" href="https://www.linkedin.com/in/tasnim-abrar-8325a928b/" target="_blank" rel="noopener">LinkedIn</a>
+
+  <form id="comment">
+    <h3>Leave a comment</h3>
+    <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+    <label>Comment<textarea name="message" rows="5" required maxlength="2000"></textarea></label>
+    <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Send comment</button>
+    <p id="status" role="status"></p>
+  </form>
 </section>
 </main>
 <footer>© 2026 Tasnim Abrar Sajin</footer>

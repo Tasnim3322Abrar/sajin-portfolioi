@@ -158,8 +158,8 @@ const answers = {
   about: 'CSE student at the University of Asia Pacific who likes building intelligent systems.',
   skills: 'Python, JavaScript, Java, C, HTML, CSS, machine learning, data structures.',
   projects: 'ASLoj online judge and the UAP CSE website.',
-  education: 'BSc in CSE, University of Asia Pacific. CGPA 3.64 / 4.0 (up to 6th semester).',
-  hire: 'Great choice! Write to 22201119@uap-bd.edu'
+  education: 'BSc in CSE, University of Asia Pacific. CGPA 3.69 / 4.0.',
+  hire: 'Great choice! Write to tasnimabrar2000@gmail.com'
 };
 const log = document.getElementById('log'), cmd = document.getElementById('cmd');
 let timer;
@@ -177,3 +177,28 @@ function run(text) {
 }
 cmd.onkeydown = e => { if (e.key === 'Enter') { run(cmd.value); cmd.value = ''; } };
 $('.cmds button').forEach(b => b.onclick = () => run(b.textContent));
+
+// Comment form: emails each comment to you through FormSubmit
+const form = document.getElementById('comment');
+const note = document.getElementById('status');
+form.onsubmit = async e => {
+  e.preventDefault();
+  const send = form.querySelector('button');
+  const data = Object.fromEntries(new FormData(form));
+  send.disabled = true;
+  note.textContent = 'Sending…';
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/tasnimabrar2000@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ ...data, _subject: 'New portfolio comment' })
+    });
+    const out = await res.json();
+    if (!res.ok || String(out.success) !== 'true') throw new Error();
+    form.reset();
+    note.textContent = 'Comment sent. Thank you!';
+  } catch (err) {
+    note.textContent = 'Your comment was not sent. Please email tasnimabrar2000@gmail.com instead.';
+  }
+  send.disabled = false;
+};
