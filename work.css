@@ -1,0 +1,8 @@
+
+/* Work section additions */
+.featured{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px;align-items:center;border:3px solid #ff8a3d;box-shadow:0 20px 50px #ff6a3d55}
+article.featured h3{font-size:1.7rem}
+article .shots img{border-radius:8px}
+.badge{display:inline-block;margin-bottom:10px;padding:4px 14px;border-radius:30px;background:linear-gradient(90deg,#ffd37a,#ff7a45);color:#2d1608;font-weight:700;font-size:.82rem}
+.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tags li{padding:2px 10px;border:1px solid var(--line);border-radius:6px;font-size:.82rem}
