@@ -2,481 +2,148 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tasnim Abrar Sajin | Portfolio</title>
-
-<!-- Bootstrap -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<!-- Icons -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-
-<!-- AOS Animation -->
-<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
-
-<!-- Google Font -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --primary: #4f46e5;
-  --accent: #22c55e;
-  --dark: #0f172a;
-  --muted: #64748b;
-  --bg: #f8fafc;
-}
-
-* { scroll-behavior: smooth; }
-
-body {
-  font-family: 'Poppins', sans-serif;
-  background: var(--bg);
-  color: var(--dark);
-}
-
-/* NAVBAR */
-.navbar {
-  backdrop-filter: blur(10px);
-  background: rgba(15, 23, 42, 0.85);
-  box-shadow: 0 10px 30px rgba(0,0,0,.15);
-}
-
-.navbar-brand {
-  font-weight: 600;
-}
-
-/* HERO */
-
-.typing-text {
-  color: #fff;
-  border-right: 3px solid #fff;
-  padding-right: 6px;
-  white-space: nowrap;
-  overflow: hidden;
-  animation: blink 0.7s infinite;
-}
-
-@keyframes blink {
-  0% { border-color: transparent; }
-  50% { border-color: #fff; }
-  100% { border-color: transparent; }
-}
-
-
-.hero {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  background: linear-gradient(135deg, #4f46e5, #22c55e);
-  color: white;
-}
-
-.hero h1 span {
-  color: #e0e7ff;
-}
-
-.hero .btn {
-  border-radius: 30px;
-  padding: 12px 30px;
-}
-
-/* SECTION */
-.section {
-  padding: 90px 0;
-}
-
-.section-title {
-  font-weight: 700;
-  margin-bottom: 50px;
-}
-
-/* SKILLS */
-.skill-card {
-  border: none;
-  border-radius: 15px;
-  padding: 30px;
-  background: white;
-  transition: all .3s ease;
-}
-
-.skill-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(0,0,0,.1);
-}
-
-/* PROJECTS */
-
-.projects-wrapper {
-  overflow: hidden;
-  position: relative;
-}
-
-.projects-track {
-  display: flex;
-  gap: 30px;
-  width: max-content;
-  animation: scrollProjects 0s linear infinite;
-}
-
-.project-card {
-  min-width: 350px;
-  max-width: 350px;
-  position: relative;
-  overflow: hidden;
-  border-radius: 15px;
-}
-
-.project-card img {
-  width: 100%;
-  display: block;
-}
-
-/* Pause on hover */
-.projects-wrapper:hover .projects-track {
-  animation-play-state: paused;
-}
-
-/* Auto-scroll animation */
-@keyframes scrollProjects {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.project-card {
-  border-radius: 15px;
-  overflow: hidden;
-  position: relative;
-  box-shadow: 0 10px 25px rgba(0,0,0,.1);
-}
-
-.project-card img {
-  transition: transform .4s ease;
-}
-
-.project-card:hover img {
-  transform: scale(1.1);
-}
-
-.project-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(15,23,42,.85);
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  opacity: 0;
-  transition: .3s;
-}
-
-.project-card:hover .project-overlay {
-  opacity: 1;
-}
-
-/* EXPERIENCE */
-.timeline {
-  border-left: 3px solid var(--primary);
-  padding-left: 30px;
-}
-
-.timeline-item {
-  margin-bottom: 30px;
-}
-
-/* contact */
-.contact-card {
-  background: #c6c4c4;
-  padding: 30px 20px;
-  border-radius: 12px;
-  transition: all 0.35s ease;
-  height: 100%;
-}
-
-.contact-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 30px rgba(255, 255, 255, 0.4);
-}
-
-.contact-card i {
-  color: #211e1e;
-  transition: color 0.35s ease;
-}
-
-.contact-card:hover i {
-  color: #0d6efd; /* Bootstrap primary blue */
-}
-
-.contact-card a {
-  color: #030303;
-  text-decoration: none;
-  word-break: break-word;
-}
-
-.contact-card:hover a {
-  color: #ffffff;
-}
-
-/* FOOTER */
-footer {
-  background: var(--dark);
-  color: white;
-  padding: 40px 0;
-}
-
-footer a {
-  color: #e0e7ff;
-  margin: 0 10px;
-}
-</style>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImxnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmQzN2EiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZjZhM2QiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHJ4PSIxMyIgZmlsbD0idXJsKCNsZykiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyZDE2MDgiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIHBhdGhMZW5ndGg9IjEiIGQ9Ik0yMCAxN0MxOCAxMyA5IDE0IDkgMTkuNTAwQzkgMjUgMjEgMjMgMjEgMjlDMjEgMzUgMTIgMzYgOSAzMiIvPjxwYXRoIHBhdGhMZW5ndGg9IjEiIGQ9Ik0yNSAzNEwzMiAxNEwzOSAzNE0yOCAyN0gzNiIvPjwvZz48L3N2Zz4=">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<script>try{if(localStorage.theme==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 </head>
-
-
-
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-<div class="container">
-  <a class="navbar-brand" href="#">Tasnim Abrar Sajin</a>
-  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
-    <span class="navbar-toggler-icon"></span>
-  </button>
-  <div class="collapse navbar-collapse" id="nav">
-    <ul class="navbar-nav ms-auto">
-      <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-      <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-      <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-      <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-      <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</div>
+<div id="progress"></div>
+<nav>
+  <a href="#home" class="brand" aria-label="Tasnim Abrar Sajin, home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48"><defs><linearGradient id="lg" x2="1" y2="1"><stop stop-color="#ffd37a"/><stop offset="1" stop-color="#ff6a3d"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lg)"/><g fill="none" stroke="#2d1608" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M20 17C18 13 9 14 9 19.500C9 25 21 23 21 29C21 35 12 36 9 32"/><path pathLength="1" d="M25 34L32 14L39 34M28 27H36"/></g></svg></a>
+  <div id="links"><a href="#about">About</a><a href="#skills">Toolbox</a><a href="#projects">Work</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+  <div class="tools"><button id="theme" type="button" aria-label="Switch light or dark mode"><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button><button id="menu" type="button" aria-controls="links" aria-expanded="false">Menu</button></div>
 </nav>
 
-<!-- HERO -->
-<section class="hero position-relative overflow-hidden">
-  <!-- Animated Background Glow -->
-  <div class="hero-glow"></div>
+<header id="home">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div>
+    <h1>Hi, I’m <span id="typed">Tasnim Abrar Sajin</span></h1>
+    <p>Engineering student, software developer, and ML &amp; computer vision enthusiast.</p>
+    <a class="btn" href="#projects">View projects</a>
+    <a class="btn" href="images/Tasnim_Abrar_Sajin_CV.pdf" download>Download CV</a>
+  </div>
 
-  <div class="container text-center position-relative" data-aos="fade-up">
-    <h1 class="display-4 fw-bold hero-title">
-      Hi, I'm <span class="typing-text"></span>
-    </h1>
+  <div id="stage">
+  <div class="orbit" aria-hidden="true"><span>Python</span><span>Java</span><span>ML</span><span>JS</span></div>
+  <svg id="head" viewBox="0 0 300 320" role="img" aria-label="Cartoon head of Sajin that follows the pointer">
+    <defs>
+      <radialGradient id="skin" cx=".38" cy=".35" r=".75"><stop stop-color="#f6c6a0"/><stop offset="1" stop-color="#c9825f"/></radialGradient>
+      <radialGradient id="hair" cx=".4" cy=".2" r=".9"><stop stop-color="#5a3b34"/><stop offset="1" stop-color="#1f1418"/></radialGradient>
+    </defs>
+    <g data-d="-6"><ellipse cx="68" cy="175" rx="20" ry="30" fill="url(#skin)"/><ellipse cx="232" cy="175" rx="20" ry="30" fill="url(#skin)"/>
+      <path d="M70 185C40 60 110 40 165 45s100 45 65 140z" fill="url(#hair)"/></g>
+    <path d="M72 140C75 70 225 70 228 140C232 215 190 285 150 285S68 215 72 140Z" fill="url(#skin)"/>
+    <g data-d="9">
+      <path d="M90 143q24-15 46-3M164 140q22-12 46 3" stroke="#2a1a1c" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <g class="eyes">
+        <ellipse cx="114" cy="167" rx="19" ry="14" fill="#fff"/><ellipse cx="186" cy="167" rx="19" ry="14" fill="#fff"/>
+        <g id="pupils"><circle cx="114" cy="168" r="9" fill="#3b2420"/><circle cx="186" cy="168" r="9" fill="#3b2420"/><circle cx="117" cy="165" r="3" fill="#fff"/><circle cx="189" cy="165" r="3" fill="#fff"/></g>
+        <path d="M94 163q20-15 40 0M166 163q20-15 40 0" stroke="#7d4a3b" stroke-width="4" fill="none"/>
+      </g>
+    </g>
+    <g data-d="17">
+      <path d="M151 170q-3 28-14 36q13 9 27 0" stroke="#a9654a" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M150 221q-18-10-40 10q22-3 40-2q18-1 40 2q-22-20-40-10Z" fill="#2a1a1c"/>
+      <path id="mouth" d="M130 240q20 9 40-2" stroke="#8c3f42" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M127 259q23-10 46 0q-5 30-23 30t-23-30Z" fill="#2a1a1c"/>
+    </g>
+    <path data-d="14" d="M70 155C45 75 95 35 140 42C155 12 225 20 228 55C262 65 250 120 230 155C225 115 215 100 195 90C165 115 125 115 108 100C85 112 78 128 70 155Z" fill="url(#hair)"/>
+    <path data-d="20" d="M112 82Q150 40 215 55M105 72Q130 45 165 40" stroke="#76504a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </svg>
+  </div>
+</header>
 
-    <p class="lead mt-3 hero-subtitle" data-aos="fade-up" data-aos-delay="200">
-      Engineering Student | Software Developer | ML & Vision Enthusiast
-    </p>
-
-      <div class="mt-4 hero-buttons d-flex justify-content-center gap-3 flex-wrap">
-    <a href="#projects" class="btn btn-light">
-      View Projects
-    </a>
-
-    <a href="#contact" class="btn btn-outline-light">
-      Contact Me
-    </a>
-
-    <a href="images/Tasnim_Abrar_Sajin_CV.pdf" class="btn btn-outline-light" download>
-      <i class="fas fa-download me-2"></i>Resume
-    </a>
-      </div>
-    </div>
+<main>
+<section id="about" class="split reveal">
+  <figure class="photo"><img src="images/Sajin.jpg" alt="Tasnim Abrar Sajin"><figcaption><b>3.64</b> CGPA</figcaption></figure>
+  <div>
+    <h2>About me</h2>
+    <p class="intro">I build software that solves real problems.</p>
+    <p>I’m a Computer Science &amp; Engineering student at the University of Asia Pacific, passionate about software development, machine learning and intelligent systems. I enjoy building scalable platforms.</p>
+    <dl>
+      <div><dt>Degree</dt><dd>BSc in CSE</dd></div>
+      <div><dt>CGPA</dt><dd>3.64 / 4.0 (up to 6th semester)</dd></div>
+      <div><dt>Interests</dt><dd>Software, ML, computer vision</dd></div>
+      <div><dt>Workshops</dt><dd>Robotics, cyber security</dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about" class="section">
-<div class="container">
-<div class="row align-items-center">
-  <div class="col-md-6" data-aos="fade-right">
-    <img src="images/Sajin.jpg" class="img-fluid rounded-4 shadow">
-  </div>
-  <div class="col-md-6" data-aos="fade-left">
-    <h2 class="section-title">About Me</h2>
-    <p>
-      I am a Computer Science & Engineering student at the University of Asia Pacific,
-      passionate about software development, machine learning, and intelligent systems.
-      I enjoy building scalable platforms and working on real-world problem-solving projects.
-    </p>
-  </div>
-</div>
-</div>
+<section id="skills" class="reveal">
+  <h2>Toolbox</h2>
+  <div class="filters"><button class="on" data-f="all">All</button><button data-f="lang">Languages</button><button data-f="web">Web</button><button data-f="cs">CS &amp; ML</button></div>
+  <ul class="chips">
+    <li data-c="lang"><i aria-hidden="true">Py</i><b>Python</b><small>Scripting and ML</small></li>
+    <li data-c="lang web"><i aria-hidden="true">JS</i><b>JavaScript</b><small>Interactive web</small></li>
+    <li data-c="lang"><i aria-hidden="true">Jv</i><b>Java</b><small>Object-oriented code</small></li>
+    <li data-c="lang"><i aria-hidden="true">C</i><b>C</b><small>Programming basics</small></li>
+    <li data-c="web"><i aria-hidden="true">&lt;/&gt;</i><b>HTML</b><small>Page structure</small></li>
+    <li data-c="web"><i aria-hidden="true">{ }</i><b>CSS</b><small>Layout and style</small></li>
+    <li data-c="cs"><i aria-hidden="true">ML</i><b>Machine learning</b><small>Models that learn</small></li>
+    <li data-c="cs"><i aria-hidden="true">DS</i><b>Data structures</b><small>Organising data</small></li>
+  </ul>
 </section>
 
-<!-- SKILLS -->
-<section id="skills" class="section bg-light">
-<div class="container">
-<h2 class="section-title text-center">Skills</h2>
-<div class="row g-4">
-  <div class="col-md-3" data-aos="zoom-in"><div class="skill-card text-center"><i class="fab fa-python fa-3x mb-3"></i><h5>Python</h5></div></div>
-  <div class="col-md-3" data-aos="zoom-in"><div class="skill-card text-center"><i class="fab fa-js fa-3x mb-3"></i><h5>JavaScript</h5></div></div>
-  <div class="col-md-3" data-aos="zoom-in"><div class="skill-card text-center"><i class="fas fa-brain fa-3x mb-3"></i><h5>Machine Learning</h5></div></div>
-  <div class="col-md-3"><div class="skill-card text-center"><i class="fab fa-java fa-3x mb-3"></i><h5>Java</h5></div></div>
-  <div class="col-md-3"><div class="skill-card text-center"><i class="fab fa-html5 fa-3x mb-3"></i><h5>HTML</h5></div></div>
-  <div class="col-md-3"><div class="skill-card text-center"><i class="fab fa-css3-alt fa-3x mb-3"></i><h5>CSS</h5></div></div>
-  <div class="col-md-3"><div class="skill-card text-center"><i class="fas fa-c fa-3x mb-3"></i><h5>C</h5></div></div>
-  <div class="col-md-3" data-aos="zoom-in"><div class="skill-card text-center"><i class="fas fa-code fa-3x mb-3"></i><h5>Data Structures</h5></div></div>
-</div>
-</div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="section">
-  <div class="container">
-    <h2 class="section-title text-center">Projects</h2>
-
-    <div class="projects-wrapper">
-      <div class="projects-track">
-
-        <!-- Project 1 -->
-        <div class="project-card">
-          <img src="images/asloj_img.png" class="img-fluid">
-          <img src="images/asloj2_img.png" class="img-fluid">
-          <div class="project-overlay">
-            <div>
-              <h5>ASLoj – Online Judge</h5>
-              <p>University-level competitive programming platform</p>
-              <a href="https://github.com/lubabahasan/ASLoj" class="btn btn-light btn-sm">GitHub</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-card">
-          <img src="images/uap_cse1.png" class="img-fluid">
-            <img src="images/uap_cse2.png" class="img-fluid">
-          <div class="project-overlay">
-            <div>
-              <h5>UAP CSE - An academic Website</h5>
-              <p>Vision-based textile inspection system</p>
-              <a href="https://cse.uap-bd.edu/" class="btn btn-light btn-sm">Website</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
+<section id="projects" class="reveal">
+  <h2>Work</h2>
+  <div class="grid">
+    <article class="tilt">
+      <div class="shots"><img src="images/asloj_img.png" alt="ASLoj screen"><img src="images/asloj2_img.png" alt="ASLoj second screen"></div>
+      <h3>ASLoj online judge</h3><p>University-level competitive programming platform.</p>
+      <a class="btn" href="https://github.com/lubabahasan/ASLoj">View on GitHub</a>
+    </article>
+    <article class="tilt">
+      <div class="shots"><img src="images/uap_cse1.png" alt="UAP CSE website"><img src="images/uap_cse2.png" alt="UAP CSE second page"></div>
+      <h3>UAP CSE website</h3><p>Academic website for the CSE department.</p>
+      <a class="btn" href="https://cse.uap-bd.edu/">Visit website</a>
+    </article>
   </div>
 </section>
 
-
-<!-- EXPERIENCE -->
-<section id="experience" class="section bg-light">
-<div class="container">
-<h2 class="section-title text-center">Experience & Education</h2>
-<div class="timeline">
-  <div class="timeline-item" data-aos="fade-right">
-    <h5>University of Asia Pacific</h5>
-    <p class="text-muted">BSc in CSE</p>
-      <p class="text-muted">cgpa-3.64/4.0(Till 6th semester)</p>
-  </div>
-  <div class="timeline-item" data-aos="fade-right">
-    <h5>Workshops</h5>
-    <p class="text-muted">Robotics, Cyber Security</p>
-  </div>
-</div>
-</div>
+<section id="education" class="reveal">
+  <h2>Education</h2>
+  <ol class="timeline">
+    <li>
+      <span class="years">Year – Year</span>
+      <h3>Secondary School Certificate (SSC)</h3>
+      <p>Your school name</p>
+      <p>GPA: add yours</p>
+    </li>
+    <li>
+      <span class="years">Year – Year</span>
+      <h3>Higher Secondary Certificate (HSC)</h3>
+      <p>Your college name</p>
+      <p>GPA: add yours</p>
+    </li>
+    <li>
+      <span class="years">Year – Present</span>
+      <h3>BSc in Computer Science &amp; Engineering</h3>
+      <p>University of Asia Pacific</p>
+      <p>CGPA: 3.64 / 4.0 (up to 6th semester)</p>
+    </li>
+  </ol>
 </section>
 
-<!-- CONTACT -->
-<section id="contact" class="section">
-  <div class="container">
-    <h2 class="section-title text-center">Contact</h2>
-
-    <div class="row g-4 text-center">
-
-      <!-- Email -->
-      <div class="col-md-4">
-        <div class="contact-card">
-          <i class="fas fa-envelope fa-2x mb-3"></i>
-          <p>
-            <a href="mailto:22201119@uap-bd.edu">
-              Email
-            </a>
-          </p>
-        </div>
-      </div>
-
-      <!-- GitHub -->
-      <div class="col-md-4">
-        <div class="contact-card">
-          <i class="fab fa-github fa-2x mb-3"></i>
-          <p>
-            <a href="https://github.com/Tasnim3322Abrar" target="_blank">
-              github
-            </a>
-          </p>
-        </div>
-      </div>
-
-      <!-- LinkedIn -->
-      <div class="col-md-4">
-        <div class="contact-card">
-          <i class="fab fa-linkedin fa-2x mb-3"></i>
-          <p>
-            <a href="https://www.linkedin.com/in/tasnim-abrar-8325a928b/" target="_blank">
-              linkedin
-            </a>
-          </p>
-        </div>
-      </div>
-
-    </div>
+<section id="terminal" class="reveal">
+  <h2>Ask my portfolio</h2>
+  <div class="term">
+    <div id="log" aria-live="polite">Type a command or tap one below.</div>
+    <label>$ <input id="cmd" aria-label="Command" placeholder="help" autocomplete="off" autocapitalize="off"></label>
+    <div class="cmds"><button type="button">about</button><button type="button">skills</button><button type="button">projects</button><button type="button">education</button><button type="button">hire</button></div>
   </div>
 </section>
 
-<footer>
-<div class="container text-center">
-<p>© 2026 Tasnim Abrar Sajin</p>
-</div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>AOS.init({ duration: 1000, once: true });</script>
-
-<script>
-  const words = ["Tasnim Abrar Sajin","A Student", "A Developer", "An Enthusiast"];
-  let wordIndex = 0;
-  let charIndex = 0;
-  let isDeleting = false;
-  const typingSpeed = 120;
-  const deletingSpeed = 80;
-  const delayBetweenWords = 1200;
-  const textElement = document.querySelector(".typing-text");
-
-  function typeEffect() {
-    const currentWord = words[wordIndex];
-
-    if (!isDeleting) {
-      textElement.textContent = currentWord.slice(0, charIndex + 1);
-      charIndex++;
-
-      if (charIndex === currentWord.length) {
-        setTimeout(() => (isDeleting = true), delayBetweenWords);
-      }
-    } else {
-      textElement.textContent = currentWord.slice(0, charIndex - 1);
-      charIndex--;
-
-      if (charIndex === 0) {
-        isDeleting = false;
-        wordIndex = (wordIndex + 1) % words.length;
-      }
-    }
-
-    setTimeout(typeEffect, isDeleting ? deletingSpeed : typingSpeed);
-  }
-
-  typeEffect();
-</script>
-
-
+<section id="contact" class="reveal">
+  <h2>Say hello</h2>
+  <a class="btn" href="mailto:22201119@uap-bd.edu">Email me</a>
+  <a class="btn" href="https://github.com/Tasnim3322Abrar" target="_blank" rel="noopener">GitHub</a>
+  <a class="btn" href="https://www.linkedin.com/in/tasnim-abrar-8325a928b/" target="_blank" rel="noopener">LinkedIn</a>
+</section>
+</main>
+<footer>© 2026 Tasnim Abrar Sajin</footer>
+<script src="script.js"></script>
 </body>
 </html>
